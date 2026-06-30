@@ -19,7 +19,7 @@
     "react-native-windows": "^0.0.0-canary.1052"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.2",
+    "@babel/core": "^7.29.6",
     "@babel/runtime": "^7.20.0",
     "@react-native-community/cli": "20.0.0",
     "@react-native/metro-config": "0.85.0-nightly-20260114-f15985f4f",
