@@ -10,7 +10,7 @@
     "directory": "packages/@rnw-scripts/babel-node-config"
   },
   "devDependencies": {
-    "@babel/core": "^7.22.0",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-transform-private-methods": "^7.22.0",
     "@babel/plugin-transform-private-property-in-object": "^7.22.0",
     "@babel/preset-env": "^7.22.0",
@@ -20,7 +20,7 @@
     "prettier": "^3.6.2"
   },
   "peerDependencies": {
-    "@babel/core": "^7.22.0",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-transform-private-methods": "^7.22.0",
     "@babel/plugin-transform-private-property-in-object": "^7.22.0",
     "@babel/preset-env": "^7.22.0",
